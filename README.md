@@ -7,6 +7,24 @@ The OpenAI Agents SDK is a lightweight yet powerful framework for building multi
 > [!NOTE]
 > Looking for the JavaScript/TypeScript version? Check out [Agents SDK JS/TS](https://github.com/openai/openai-agents-js).
 
+## Installation
+
+Get started with:
+
+```bash
+pip install openai-agents
+
+## Minimal Starter Example
+
+The simplest way to test your setup:
+
+```python
+from openai_agents import Agent
+
+agent = Agent()  # Uses default settings
+response = agent.ask("What's 2+2?")
+print(response)
+
 ### Core concepts:
 
 1. [**Agents**](https://openai.github.io/openai-agents-python/agents): LLMs configured with instructions, tools, guardrails, and handoffs
